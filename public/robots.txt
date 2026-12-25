@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eunbino.github.io/atelier-nore-fashion/sitemap.xml
