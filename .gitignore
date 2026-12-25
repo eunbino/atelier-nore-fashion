@@ -9,3 +9,5 @@ raw-img
 shots
 qa-report.json
 qa-err.txt
+qa-live-err.txt
+qa-live-report.json
