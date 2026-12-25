@@ -123,6 +123,8 @@ One-time setup: **Settings → Pages → Deploy from a branch → `gh-pages` / (
 
 Reproduce with `npm run build && python qa_desktop.py` (needs `pip install playwright && playwright install chromium`); screenshots are written to `shots/` and the report is printed as JSON.
 
+The deployed site can be re-checked end-to-end (HTTP status of every asset, interactions, mobile) with `python qa_live.py`.
+
 ## Project layout
 
 ```
@@ -141,6 +143,7 @@ fashion-showcase-demo/
 │                              # BagDrawer, Lookbook, Atelier, Contact, Footer,
 │                              # WhatsAppFloat, Toast, Reveal, Icons
 ├── scripts/deploy.sh          # build + publish dist/ to gh-pages
+├── qa_desktop.py · qa_live.py # headless Chromium checks (local build / live site)
 ├── docs/                      # preview images used in this README
 └── LICENSE
 ```

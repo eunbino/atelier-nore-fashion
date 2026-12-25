@@ -1,0 +1,38 @@
+{
+  "url": "https://eunbino.github.io/atelier-nore-fashion/",
+  "errors": [],
+  "failed": [],
+  "responses": {
+    "(page)": 200,
+    "og-image.jpg": 200,
+    "favicon.svg": 200,
+    "robots.txt": 200,
+    "sitemap.xml": 200,
+    "images/hero.webp": 200,
+    "images/p-draped-wool-coat.webp": 200,
+    "images/lookbook.webp": 200
+  },
+  "checks": {
+    "main_status": 200,
+    "title": "Atelier Nore — The Quiet Line | SS27 Fashion & Clothing Brand",
+    "h1": "The Quiet Line",
+    "fonts": [
+      true,
+      true
+    ],
+    "hero_img_ok": true,
+    "images_total": 16,
+    "images_broken": [],
+    "women_cards": 4,
+    "modal_title": "The Draped Wool Coat",
+    "bag_title": "Your bag (1)",
+    "prefill_topic": "Order enquiry",
+    "prefill_has_item": true,
+    "contact_sent": true,
+    "wa_links": 6,
+    "mobile_overflow": {
+      "sw": 390,
+      "cw": 390
+    }
+  }
+}
